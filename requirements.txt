@@ -1,0 +1,4 @@
+numpy #processes large numerical arrays
+pillow #opens and manipulates images
+matplotlib #generates scienctific graphs
+scipy
